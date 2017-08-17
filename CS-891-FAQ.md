@@ -55,7 +55,7 @@
 
     Please see the instructions here.
 
-11 **Where is the source code described in this course?**
+11. **Where is the source code described in this course?**
 
     We've created a GitHub repository for the CS 891 assignments and examples, which you can access here. You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code here and you can browse all the Android source code online here.
 
@@ -65,4 +65,5 @@
     *   https://www.coursera.org/learn/java-for-android, 
     *   https://www.coursera.org/learn/androidapps, or 
     *   https://www.coursera.org/learn/androidapps-2 
-    individually you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go to https://www.coursera.org/specializations/android-app-development it will ask you to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
+   
+individually you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go to https://www.coursera.org/specializations/android-app-development it will ask you to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
