@@ -66,4 +66,4 @@
     *   https://www.coursera.org/learn/androidapps, or 
     *   https://www.coursera.org/learn/androidapps-2 
    
-individually you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go to https://www.coursera.org/specializations/android-app-development it will ask you to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
+    individually you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go to https://www.coursera.org/specializations/android-app-development it will ask you to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
