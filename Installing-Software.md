@@ -15,7 +15,7 @@ Click the 'New Project' button to create your own repository for your coursework
 
 ![New Repository](http://i.imgur.com/xPQQkN7.png)
 
-Once that is complete, you should be taken to your repository (which again will be relative to CS892 instead of CS251).  Click on the 'Settings' butt on the right hand side:
+Once that is complete, you should be taken to your repository (which again will be relative to CS891 instead of CS251).  Click on the 'Settings' butt on the right hand side:
 
 ![Click on Settings](http://i.imgur.com/7cOs0vP.png)
 
