@@ -1,15 +1,16 @@
-What are the course objectives?
-Upon completing this course, students should be able to:
+1. **What are the course objectives?**
 
-Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android platform.
+    Upon completing this course, students should be able to:
 
-Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate these complexities.
+    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android platform.
 
-Be fluent in the use of Java 8 object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
+    *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate these complexities.
 
-Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android middleware.
+    *   Be fluent in the use of Java 8 object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
 
-Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
+    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android middleware.
+
+    *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
 
 What are your assumptions about--and expectations for--students taking CS 891?
 This material is intended for self-motivated students who
