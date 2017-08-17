@@ -35,7 +35,7 @@
 
 6. **Who is eligible to enroll in this class and access the material?**
 
-    Anyone is welcome to view the programming assignments and lecture material. However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my LiveLessons tutorial videos.
+    Anyone is welcome to view the [programming assignments](https://github.com/douglascraigschmidt/CS891/tree/master/assignments) and [lecture material](http://www.dre.vanderbilt.edu/~schmidt/cs891#lectures). However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my [LiveLessons](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons) tutorial videos.
 
 7. **When will the screencasts of the class lectures be available?**
     The screencasts will typically be posted by the morning after the class lecture is given. There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day. In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
@@ -45,25 +45,25 @@
     It is not necessary to include comments at the top of your source code files with your name, email, honor code statement, assignment name, date, etc. since
 
     *   We're using GitLab, so the course staff know whose code we're reviewing
-    *   The Vanderbilt Honor Code applies to everything we do in CS 891, as per discussions in the first class.
+    *   The Vanderbilt [Honor Code](http://www.vanderbilt.edu/student_handbook/the-honor-system) applies to everything we do in CS 891, as per discussions in the first class.
 
 9. **How should student GitLab accounts be created and structured?**
 
-    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be structured like the assignment folder here, i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
+    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS891/tree/master/assignments), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
 
 10. **What is the process for initial submissions and resubmissions of programming assignments?**
 
-    Please see the instructions here.
+    Please see the instructions [here](http://www.dre.vanderbilt.edu/~schmidt/cs891/assignments.html).
 
 11. **Where is the source code described in this course?**
 
-    We've created a GitHub repository for the CS 891 assignments and examples, which you can access here. You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code here and you can browse all the Android source code online here.
+    We've created a GitHub repository for the CS 891 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS891). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java) and you can browse all the Android source code online [here](https://android.googlesource.com).
 
 12. **How can we enroll for free sessions of the Android App Development MOOC Specialization?**
 
-    If you go to 
+    If you go to the individual MOOCs at
     *   https://www.coursera.org/learn/java-for-android, 
     *   https://www.coursera.org/learn/androidapps, or 
     *   https://www.coursera.org/learn/androidapps-2 
    
-    individually you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go to https://www.coursera.org/specializations/android-app-development it will ask you to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
+    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
