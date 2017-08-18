@@ -3,6 +3,7 @@
 # Monday
 
 * 8am to 8:45am: Doug (ESB room 48)
+* 12:00 noon to 2:00pm Alison Chen
 
 # Tuesday
 
@@ -13,3 +14,5 @@
 # Thursday
 
 # Friday
+* 12:00 noon to 2:00pm Alison Chen
+
