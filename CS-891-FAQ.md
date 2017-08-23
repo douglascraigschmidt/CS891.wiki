@@ -67,3 +67,9 @@
     *   https://www.coursera.org/learn/androidapps-2 
    
     you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
+
+13. **What is the Difference Between CS 891 and [CS 892](http://www.dre.vanderbilt.edu/~schmidt/cs892)?**
+
+    There's no one answer to that question since these courses change every semester based on whatever my latest interests are.  At this point, I have about 30+ weeks of material on Java and Android (which continues to grow), so I simply split this material into chunks that are ~15 weeks long and cover it in these two clases.
+
+    For this fall semester of 2017, CS 891 will focus primarily on Java 8 concurrent and parallel frameworks, whereas CS 892 in the spring semester of 2018 will focus more on Android concurrency and communication frameworks. However, I'm sure things will change over the next 8 months or so as I learn new things about Java and Android, as well as how those platforms evolve during that time.
