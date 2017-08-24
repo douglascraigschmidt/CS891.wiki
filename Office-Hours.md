@@ -23,5 +23,5 @@
 
 # Friday
 * 12:00 noon to 2:00pm Alison Chen
-* 3:30 pm to 5 pm: Rounak Salim
+* 2:30 pm to 4 pm: Rounak Salim
 
