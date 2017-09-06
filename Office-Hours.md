@@ -1,7 +1,7 @@
 **Office hours are held in FGH 226 unless otherwise noted below.**
 
 # Monday
-* 8am to 8:45am: Doug (ESB room 48)
+* 8am to 8:45am: Doug (ESB room 44)
 * 11:00am to 1:00pm: Alison Chen
 * 3:00pm to 4:30pm: Jesse Seales
 * 3:30pm to 5pm: Rounak Salim
@@ -13,7 +13,7 @@
 * 2:30pm to 3:30pm: Rounak Salim
 
 # Wednesday
-* 8am to 8:45am: Doug (ESB room 48)
+* 8am to 8:45am: Doug (ESB room 44)
 * 3:30pm to 5pm: Rounak Salim
 
 # Thursday
