@@ -4,7 +4,7 @@
 * 8am to 8:45am: Doug (ESB room 44)
 * 11:00am to 1:00pm: Alison Chen
 * 3:00pm to 4:30pm: Jesse Seales
-* 3:30pm to 5pm: Rounak Salim
+* 2:30pm to 4pm: Rounak Salim
 
 
 # Tuesday
@@ -14,12 +14,12 @@
 
 # Wednesday
 * 8am to 8:45am: Doug (ESB room 44)
-* 3:30pm to 5pm: Rounak Salim
+* 2:30pm to 4pm: Rounak Salim
 
 # Thursday
 * 10:30am to 12:00 noon: Jesse Seales
 * 12:00 noon to 2:00pm: Michael Evans
-* 2:30pm to 3:30pm: Rounak Salim
+* 2:30pm to 4:00pm: Rounak Salim
 
 # Friday
 * 12:00 noon to 2:00pm Alison Chen
