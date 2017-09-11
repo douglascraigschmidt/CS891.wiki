@@ -73,3 +73,19 @@
     There's no one answer to that question since these courses change every semester based on whatever my latest interests are.  At this point, I have about 30+ weeks of material on Java and Android (which continues to grow), so I simply split this material into chunks that are ~15 weeks long and cover it in these two clases.
 
     For this fall semester of 2017, CS 891 will focus primarily on Java 8 concurrent and parallel frameworks, whereas CS 892 in the spring semester of 2018 will focus more on Android concurrency and communication frameworks. However, I'm sure things will change over the next 8 months or so as I learn new things about Java and Android, as well as how those platforms evolve during that time.
+
+13. **How Do I Pull New Assignments from the Instructor Repository onto My Gitlab Repository?**
+
+    The steps to pull changes from the GitHub repository and push those changes to your GitLab repository are as follows (make sure you're in the directory where you have your GitLab repository cloned): 
+
+    Make sure you have a remote (called upstream or whatever you want) set up for the GitHub repository 
+
+git remote add upstream https://github.com/douglascraigschmidt/CS891.git
+
+    Pull the changes in from the GitHub repository 
+
+git pull upstream master 
+    After you've got the changes, you can push the changes up to your GitLab repository using your origin remote (points to your GitLab repository) 
+
+git push origin master 
+ 
