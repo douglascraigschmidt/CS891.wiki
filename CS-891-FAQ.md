@@ -80,13 +80,13 @@
 
     * Make sure you have a remote (called upstream or whatever you want) set up for the GitHub repository 
 
-    `git remote add upstream https://github.com/douglascraigschmidt/CS891.git`
+        `git remote add upstream https://github.com/douglascraigschmidt/CS891.git`
 
     * Pull the changes in from the GitHub repository 
 
-    `git pull upstream master`
+        `git pull upstream master`
 
     * After you've got the changes, you can push the changes up to your GitLab repository using your origin remote (points to your GitLab repository) 
 
-    `git push origin master`
+        `git push origin master`
  
