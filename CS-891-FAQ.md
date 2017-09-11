@@ -82,11 +82,11 @@
 
 `git remote add upstream https://github.com/douglascraigschmidt/CS891.git`
 
-    * Pull the changes in from the GitHub repository 
+* Pull the changes in from the GitHub repository 
 
 `git pull upstream master`
 
-    * After you've got the changes, you can push the changes up to your GitLab repository using your origin remote (points to your GitLab repository) 
+* After you've got the changes, you can push the changes up to your GitLab repository using your origin remote (points to your GitLab repository) 
 
 `git push origin master`
  
