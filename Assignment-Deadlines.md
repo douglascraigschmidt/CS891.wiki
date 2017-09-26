@@ -11,3 +11,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 2a](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment2a)
 * Initial submission: Friday, September 22nd at 11:59pm central time
 * Revised submission: with the assignment 2b final submission
+
+[Assignment 2b](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment2b)
+* Initial submission: Friday, September 29th at 11:59pm central time
+* Revised submission: TBD
