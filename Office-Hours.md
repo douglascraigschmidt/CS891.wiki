@@ -9,7 +9,7 @@
 
 # Tuesday
 * 10:30am to 12:00 noon: Jesse Seales
-* 12:00 noon to 2:00pm: Michael Evans
+* 10:55am noon to 12:55pm: Michael Evans
 * 2:30pm to 3:30pm: Rounak Salim
 
 # Wednesday
@@ -18,7 +18,7 @@
 
 # Thursday
 * 10:30am to 12:00 noon: Jesse Seales
-* 12:00 noon to 2:00pm: Michael Evans
+* 10:55am noon to 12:55pm: Michael Evans
 * 2:30pm to 4:00pm: Rounak Salim
 
 # Friday
