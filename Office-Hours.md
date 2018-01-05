@@ -2,7 +2,7 @@
 
 # Monday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
-* 11:00am to 1:00pm: Alison Chen
+* 12:30pm to 2:30pm: Josephine Zink-Duda
 * 3:00pm to 4:30pm: Jesse Seales
 * 2:30pm to 4pm: Rounak Salim
 
@@ -14,6 +14,7 @@
 
 # Wednesday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
+* 12:30pm to 2:30pm: Josephine Zink-Duda
 * 2:30pm to 4pm: Rounak Salim
 
 # Thursday
@@ -22,6 +23,5 @@
 * 2:30pm to 4:00pm: Rounak Salim
 
 # Friday
-* 12:00 noon to 2:00pm Alison Chen
 * 2:30pm to 4pm: Rounak Salim
 
