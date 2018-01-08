@@ -13,10 +13,11 @@
 
 # Wednesday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
+* 11:00am to noon: Michael Evans
 * 12:30pm to 2:30pm: Josephine Zink-Duda
 
 # Thursday
-* 10:55am noon to 12:55pm: Michael Evans
+* 10:55am to 12:55pm: Michael Evans
 * 1:00pm to 3:30pm: Jesse Seales
 
 # Friday
