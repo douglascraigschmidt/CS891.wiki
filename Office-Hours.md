@@ -2,24 +2,22 @@
 
 # Monday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
-* 12:30pm to 2:30pm: Josephine Zink-Duda
-* 2:30pm to 4:00pm: Rounak Salim
-
+* 12:30pm to 3:00pm Amanda Brandeen
+* 2:00pm to 4:30pm: Sameer Puri
 
 # Tuesday
-* 10:55am noon to 12:55pm: Michael Evans
-* 1:00pm to 3:30pm: Jesse Seales
-* 2:30pm to 5:00pm: Rounak Salim
+* 11:30am to 2:00pm: Tessa Jensen
+* 12:30pm to 1:00pm: Michael Evans
 
 # Wednesday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
 * 11:00am to noon: Michael Evans
-* 12:30pm to 2:30pm: Josephine Zink-Duda
+* 12:30pm to 3:00pm Amanda Brandeen
 
 # Thursday
-* 10:55am to 12:55pm: Michael Evans
-* 1:00pm to 3:30pm: Jesse Seales
+* 11:30am to 2:00pm: Tessa Jensen
+* 12:30pm to 1:00pm: Michael Evans
 
 # Friday
-* 1:00pm to 3:00pm: Rounak Salim
+* 11:00am to 1:00pm: Sameer Puri
 
