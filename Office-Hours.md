@@ -8,7 +8,7 @@
 
 # Tuesday
 * 11:30am to 2:00pm: Tessa Jensen
-* 12:30pm to 1:00pm: Michael Evans
+* 12:30pm to 1:30pm: Michael Evans
 
 # Wednesday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
