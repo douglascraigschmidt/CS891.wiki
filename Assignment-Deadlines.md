@@ -21,3 +21,7 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 2](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment2)
 * Final submission: Thursday, October 25th at 11:59pm central time
+
+[Assignment 3](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment3)
+* Initial submission: Thursday, November 1st at 11:59pm central time
+* Revised submission: TBD
