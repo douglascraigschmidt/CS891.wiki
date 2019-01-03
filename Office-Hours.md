@@ -4,7 +4,7 @@
 * 8am to 8:45am: Doug (Wond'ry Atrium)
 * 11:00am to 12:00pm: Michael Evans
 * Noon to 2:30pm: Tessa Jensen
-* 2:00pm to 4:30pm: Sameer Puri
+* 2:00pm to 4:00pm: Sameer Puri
 
 # Tuesday
 * 10am to noon Amanda Brandeen
@@ -19,5 +19,5 @@
 * 10am to noon Amanda Brandeen
 
 # Friday
-* 11:00am to 1:00pm: Sameer Puri
+* noon to 2:00pm: Sameer Puri
 
