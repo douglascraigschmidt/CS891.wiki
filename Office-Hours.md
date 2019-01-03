@@ -19,5 +19,5 @@
 * 10am to noon Amanda Brandeen
 
 # Friday
-* noon to 2:00pm: Sameer Puri
+* Noon to 2:00pm: Sameer Puri
 
