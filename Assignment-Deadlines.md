@@ -1,6 +1,6 @@
 The following are the various due dates for the programming assignments in this course:
 
 [Assignment 1a](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment1a)
-* Initial submission: ...
+* Initial submission: Wednesday, January 16th at 11:59pm
 * Revised submission: with assignment 1b submission
 
