@@ -18,4 +18,5 @@
 
 # Friday
 * 10:30 to 1pm: Naomi Watson
+* 1 to 3pm: Young in Kim
 
