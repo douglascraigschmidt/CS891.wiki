@@ -15,6 +15,7 @@
 
 # Thursday
 * 9:30 to 11:30am: Martin Wang
+* 12 to 2pm: Young in Kim
 
 # Friday
 * 10:30 to 1pm: Naomi Watson
