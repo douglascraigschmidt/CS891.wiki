@@ -11,9 +11,9 @@ You will be required to make a GitLab account.  You may do so [here](https://git
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
-Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle, making sure to replace the CS251 course info with CS891 (e.g., [git@github.com:douglascraigschmidt/CS251.git](git@github.com:douglascraigschmidt/CS251.git) with [git@github.com:douglascraigschmidt/CS891.git](git@github.com:douglascraigschmidt/CS891.git), etc.). 
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-891-fall-2019", as shown in the following screenshot:
 
-![New Repository](http://i.imgur.com/xPQQkN7.png)
+![New Repository](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
 
 Once that is complete, you should be taken to your repository (which again will be relative to CS891 instead of CS251).  Click on the 'Settings' butt on the right hand side:
 
