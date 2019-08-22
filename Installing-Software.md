@@ -28,3 +28,5 @@ On the Settings page, please make sure that Project visibility is set to 'privat
 Finally, please click on the 'Members' button under 'Settings' and then add my GitLab ID and the GitLab IDs for the various TAs/graders in the course as "Maintainers," as shown in the following screenshot:
 
 ![Maintainers](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-5.png)
+
+If you have any questions please make sure to post them to the course discussion forum on Piazza.
