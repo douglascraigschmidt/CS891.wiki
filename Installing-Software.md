@@ -11,13 +11,17 @@ You will be required to make a GitLab account.  You may do so [here](https://git
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
-Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-891-fall-2019", as shown in the following screenshot:
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-891-fall-2019" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
 
-![New Repository](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
+![Create project](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
 
-Once that is complete, you should be taken to your repository (which again will be relative to CS891 instead of CS251).  Click on the 'Settings' butt on the right hand side:
+Once that is complete, you should click on the "Create project" button, which will taken you to your repository, as shown in the following screenshot:
 
-![Click on Settings](http://i.imgur.com/7cOs0vP.png)
+![new repository](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-3.png)
+
+At this point, please click on the 'Settings' button on the left-hand side of the page, which should show the following screenshot:
+
+![Click on Settings](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-4.png)
 
 On the first Settings page, please make sure that 'Private' is selected.  (**VERY IMPORTANT**: Failure to do so will have consequences)
 
