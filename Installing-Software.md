@@ -9,7 +9,7 @@ can download all the Android source code online <A HREF="http://source.android.c
 
 You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
 
-![Homepage](http://i.imgur.com/zSqfIdS.png)
+![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Gif/git-1.png)
 
 Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle, making sure to replace the CS251 course info with CS891 (e.g., [git@github.com:douglascraigschmidt/CS251.git](git@github.com:douglascraigschmidt/CS251.git) with [git@github.com:douglascraigschmidt/CS891.git](git@github.com:douglascraigschmidt/CS891.git), etc.). 
 
