@@ -23,10 +23,8 @@ At this point, please click on the 'Settings' button on the left-hand side of th
 
 ![Click on Settings](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-4.png)
 
-On the first Settings page, please make sure that 'Private' is selected.  (**VERY IMPORTANT**: Failure to do so will have consequences)
+On the Settings page, please make sure that Project visibility is set to 'private' is selected.  
 
-![Save changes!](http://i.imgur.com/fRJ0Lyt.png)
+Finally, please click on the 'Members' button under 'Settings' and then add my GitLab ID and the GitLab IDs for the various TAs/graders in the course as "Maintainers," as shown in the following screenshot:
 
-Don't forget to scroll down and save your changes if you made any:
-
-![Save changes!](http://i.imgur.com/c9CTHx2.png)
+![Maintainers](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-5.png)
