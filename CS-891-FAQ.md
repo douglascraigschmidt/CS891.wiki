@@ -25,7 +25,7 @@
 
     This course assumes that students are comfortable programming in Java and Android. If you don't have any Java or Android programming experience you should watch the material available at the Android App Development Coursera specialization website.
 
-4. **What happens if we don't submit our code for instructor review by the deadline?*
+4. **What happens if we don't submit our code for instructor review by the deadline?**
 
     Not having your code available for instructor review adds extra work for the course staff. Therefore, if you don't submit your code by the deadline you will receive 0 for the assignment.
 
