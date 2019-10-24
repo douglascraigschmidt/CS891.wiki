@@ -18,4 +18,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 2c](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment2c)
 * Initial submission: Monday, October 21st at 11:59pm
-* Revised submission: with assignment 2c resubmission
+* Revised submission: Monday, October 28th at 11:59pm
