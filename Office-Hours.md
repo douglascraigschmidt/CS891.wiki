@@ -6,6 +6,7 @@
 * 1 to 3pm: Olivia Tanzman
 
 # Tuesday
+* 11:00 to 1:00pm: Lucy Liu
 * 2:00 to 4:00pm: Allison Trager
 
 # Wednesday
@@ -14,6 +15,7 @@
 * 1 to 3pm: Olivia Tanzman
 
 # Thursday
+* 11:00 to 1:00pm: Lucy Liu
 * 2:00 to 4:00pm: Allison Trager
 
 # Friday
