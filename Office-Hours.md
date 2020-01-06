@@ -2,7 +2,7 @@
 
 # Monday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
-* 10:30 to 12:30pm: Olivia Tanzman
+* 11:00 to 12:30pm: Olivia Tanzman
 * 1:00 to 3:30pm: Naomi Watson
 
 # Tuesday
@@ -11,7 +11,7 @@
 
 # Wednesday
 * 8am to 8:45am: Doug (Wond'ry Atrium)
-* 10:30 to 12:30pm: Olivia Tanzman
+* 11:00 to 12:30pm: Olivia Tanzman
 * 1:00 to 3:30pm: Naomi Watson
 
 # Thursday
