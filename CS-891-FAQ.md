@@ -80,7 +80,7 @@
 
     * Make sure you have a remote (called skeletons or whatever you want) set up for the GitHub repository 
 
-        `git remote add skeletons https://github.com/douglascraigschmidt/CS891.git`
+        `git remote add skeletons git@github.com:douglascraigschmidt/CS891.git`
 
     * Pull the changes in from the GitHub repository 
 
