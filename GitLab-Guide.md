@@ -50,7 +50,7 @@ Now there are two possibilities that could happen when we pull like this, let's 
 
     A. There is a merge conflict:
 
-Let's say Doug wants us to further modify those two files again, but because everyone has different implementations of the code, he wants to start us all off with the same baseline level of code. This means some people will have code in conflict with that of Doug's. If this happens, well, uhhhh, you would have to solve some merge conflicts. Try this guide from GitHub. Good luck.
+Let's say Doug wants us to further modify those two files again, but because everyone has different implementations of the code, he wants to start us all off with the same baseline level of code. This means some people will have code in conflict with that of Doug's. If this happens, well, uhhhh, you would have to solve some merge conflicts. Try [this guide](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line) from GitHub.
 
     B. There is an automatic merge:
 
