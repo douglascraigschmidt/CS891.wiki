@@ -2,7 +2,7 @@ This guide is intended to help you correctly apply Git commands to your GitLab r
 
 1. Setting up git folder on your local machine
 
-    a. At this point, assuming assignment1a has been pulled to your machine, you should have a folder that looks similar to this:
+a. At this point, assuming assignment1a has been pulled to your machine, you should have a folder that looks similar to this:
 ![RootFolder](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/ss-1.png)
 
 The following command was used to see all files and folders (including hidden ones):
@@ -11,7 +11,7 @@ ls -al
 
 As we can see there are two folders, a README.md file and one hidden file .git (it could be a hidden .git folder instead on yours).
 
-    b. Next, we need to check our remotes, these are the remote repositories we have pointed to from this local repo:
+b. Next, we need to check our remotes, these are the remote repositories we have pointed to from this local repo:
 ![RemoteRepos](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/ss-2.png)
 
 The following command was used to look at all git remote in a more verbose (more detailed) manner:
@@ -20,7 +20,7 @@ git remote -v
 
 As we can see there are two remotes, "origin" and "skeleton", both have fetch and push capabilities. "origin" is connected to the remote repository at GitLab, while skeleton is connected to the remote repository at GitHub. Don't worry about the different url format, this is if you're using ssh or https as protocol method (Read more on the differences here)
 
-    c. Finally, we need to configure our upstream remote. This is so when you do "git push" without any options attached, it will automatically push to origin/master.
+c. Finally, we need to configure our upstream remote. This is so when you do "git push" without any options attached, it will automatically push to origin/master.
 ![GitPush](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/ss-3.png)
 
 The following command was used to inspect which upstream do we have currently:
