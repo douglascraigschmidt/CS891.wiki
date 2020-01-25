@@ -18,7 +18,7 @@ The following command was used to look at all git remote in a more verbose (more
 
 git remote -v
 
-As we can see there are two remotes, "origin" and "skeleton", both have fetch and push capabilities. "origin" is connected to the remote repository at GitLab, while skeleton is connected to the remote repository at GitHub. Don't worry about the different url format, this is if you're using ssh or https as protocol method (Read more on the differences here)
+As we can see there are two remotes, "origin" and "skeleton", both have fetch and push capabilities. "origin" is connected to the remote repository at GitLab, while skeleton is connected to the remote repository at GitHub. Don't worry about the different url format, this is if you're using ssh or https as protocol method (Read more on the differences [here](http://jr0cket.co.uk/2016/05/ssh-or-https-that-is-the-github-question.html)
 
 c. Finally, we need to configure our upstream remote. This is so when you do "git push" without any options attached, it will automatically push to origin/master.
 ![GitPush](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/ss-3.png)
