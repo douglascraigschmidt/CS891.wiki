@@ -5,8 +5,7 @@ Most people probably have already figured this out, but if there are still probl
 1. Setting up git folder on your local machine
 
     a. At this point, assuming assignment1a has been pulled to your machine, you should have a folder that looks similar to this:
-
-
+[RootFolder](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/ss-1.png)
 
 The following command was used to see all files and folders (including hidden ones):
 
