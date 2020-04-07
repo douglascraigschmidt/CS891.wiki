@@ -23,3 +23,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 3b](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment3b)
 * Initial submission: Thursday, April 2nd at 11:59pm
 * Revised submission: Thursday, April 9th at 11:59pm
+
+[Assignment 4](https://github.com/douglascraigschmidt/CS891/tree/master/assignments/assignment4)
+* Initial submission: Tuesday, April 14th at 11:59pm
+* Revised submission: with assignment 4 resubmission (TBA)
