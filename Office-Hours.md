@@ -1,24 +1,16 @@
-**Office hours are held in FGH 226 unless otherwise noted below.**
+Office hours are held in person and/or by Zoom, as described below. Please see the Piazza site for the relevant Zoom URLs. 
+If you need to discuss issues outside of these times please contact me.
 
-# Monday
-* 8am to 8:45am: Doug (Wond'ry Atrium)
-* 11:00 to 12:30pm: Olivia Tanzman
-* 1:00 to 3:30pm: Naomi Watson
+<B>Monday</B>
+* 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
-# Tuesday
-* 11:00 to 1:00pm: Lucy Liu
-* 2:00 to 4:00pm: Allison Trager
+<B>Tuesday</B>
 
-# Wednesday
-* 8am to 8:45am: Doug (Wond'ry Atrium)
-* 11:00 to 12:30pm: Olivia Tanzman
-* 1:00 to 3:30pm: Naomi Watson
+<B>Wednesday</B>
+* 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
-# Thursday
-* 11:00 to 1:00pm: Lucy Liu
-* 2:00 to 4:00pm: Allison Trager
+<B>Thursday</B>
 
-# Friday
-* 1:00 to 3:30pm: Naomi Watson
+<B>Friday</B>
 
 
