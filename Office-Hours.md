@@ -8,6 +8,7 @@ If you need to discuss issues outside of these times please contact me.
 
 <B>Wednesday</B>
 * 10am to 11am: Doug Schmidt (in front of the Wond'ry)
+* 2pm to 4pm: Haoju Leng (zoom link available on piazza)
 
 <B>Thursday</B>
 
