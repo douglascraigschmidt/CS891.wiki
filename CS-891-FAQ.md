@@ -82,9 +82,9 @@
 
         `git push origin master`
  
-14. **What is the Form and Content of the Quizzes?**
+14. **What is the Form and Content of the Quizzes and/or Exams?**
 
-    The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos uploaded to the [course website](http://www.dre.vanderbilt.edu/~schmidt/cs891) and know how to resolve these types of problems.
+    The quizzes/exams will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz/exam will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes/exams is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz/exam.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos uploaded to the [course website](http://www.dre.vanderbilt.edu/~schmidt/cs891) and know how to resolve these types of problems.
 
 15. **How do we find out our grades on the programming assignments?**
 
@@ -105,3 +105,7 @@
 19. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
+
+20. **What is the Google Survey Form and Why is It Important?**
+
+    The Google survey form collections information (such as the link to your GitLab repository) so the instructor and course staff can review and grade your solution.  This form also ensures you understand the instructions you must follow to have your program reviewed and graded. A link to this form will be posted on piazza several days before the initial submission is due (see FAQ item #10 above for information on the initial submission process). If you don't submit this form on time your submission will not be reviewed or graded.
