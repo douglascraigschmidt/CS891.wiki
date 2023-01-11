@@ -57,7 +57,7 @@
 
 11. **Where is the source code described in this course?**
 
-    We've created a GitHub repository for the CS 891 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS891). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java).
+    We've created a GitHub repository for the CS 891 assignments, which you can access [here](https://github.com/douglascraigschmidt/CS891). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can access all the Java source code [here](https://openjdk.org/projects/jdk/). The PDFs versions of the slides associated with case study walkthroughs in class always include the URL for the particular source code example being discussed. 
 
 12. **How can we learn more about object-oriented and functional programming in modern Java?**
 
