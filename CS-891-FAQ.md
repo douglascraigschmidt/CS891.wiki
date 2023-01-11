@@ -64,7 +64,7 @@
     To learn about object-oriented programming in Java please enroll for free sessions of the Android App Development MOOC Specialization by going to the individual MOOCs at
     *   https://www.coursera.org/learn/java-for-android 
    
-    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  Likewise, to learn about functional programming in modern Java please check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
+    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  To learn about functional programming in modern Java please check out this [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).  Likewise, to learn about sequential streams programming in modern Java please check out this [YouTube playlist](https://www.dre.vanderbilt.edu/~schmidt/cs253). 
 
 13. **How Do I Pull New Assignments from the Instructor Repository onto My Gitlab Repository?**
 
