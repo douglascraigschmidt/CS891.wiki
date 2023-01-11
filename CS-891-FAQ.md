@@ -84,7 +84,7 @@
  
 14. **What is the Form and Content of the Quizzes?**
 
-    The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos  and know how to resolve these types of problems.
+    The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos uploaded to the [course website](http://www.dre.vanderbilt.edu/~schmidt/cs891) and know how to resolve these types of problems.
 
 15. **How do we find out our grades on the programming assignments?**
 
