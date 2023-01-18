@@ -100,7 +100,7 @@
 
 18. **How can we get help on our programming assignments?**
 
-    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
+    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently. Without this information it's nearly impossible to provide useful feedback.
 
 19. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
