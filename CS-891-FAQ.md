@@ -112,4 +112,4 @@
 
 21. **How Will We Know When New Programming Assignments Are Available?**
 
-    When a new assignment is available it will be announced on piazza, along with a video walkthrough of the assignment specification, skeletons, and unit tests.  The due dates for all assignments are available [here](https://github.com/douglascraigschmidt/CS891/wiki/Assignment-Deadlines).
+    When a new assignment is ready for release (e.g., the previous assignment is complete, the automated tests are installed, and a video walkthrough of the assignment specification, skeletons, and tests is available) it will be announced on piazza.  The due dates for all assignments are available [here](https://github.com/douglascraigschmidt/CS395/wiki/Assignment-Deadlines).
