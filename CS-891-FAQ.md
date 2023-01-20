@@ -109,3 +109,7 @@
 20. **What is the Google Survey Form and Why is It Important?**
 
     The Google survey form collections information (such as the link to your GitLab repository) so the instructor and course staff can review and grade your solution.  This form also ensures you understand the instructions you must follow to have your program reviewed and graded. A link to this form will be posted on piazza several days before the initial submission is due (see FAQ item #10 above for information on the initial submission process). If you don't submit this form on time your submission will not be reviewed or graded.
+
+21. **How Will We Know When New Programming Assignments Are Available?**
+
+    When a new assignment is available it will be announced on piazza, along with a video walkthrough of the assignment specification, skeletons, and unit tests.  The due dates for all assignments are available [here](https://github.com/douglascraigschmidt/CS395/wiki/Assignment-Deadlines).
