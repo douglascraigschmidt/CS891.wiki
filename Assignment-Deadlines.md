@@ -1,5 +1,9 @@
 The following are the various due dates for the programming assignments in this course (this page will be updated as the course progresses):
 
-[Assignment 1](https://github.com/douglascraigschmidt/CS395/tree/master/assignment1)
+[Assignment 1a](https://github.com/douglascraigschmidt/CS891/tree/master/assignment1a)
 * Initial submission: Wednesday, January 18th, 2023 by 11:59pm
-* Revised submission: with assignment 1 final submission
+* Revised submission: with assignment 1b final submission
+
+[Assignment 1b](https://github.com/douglascraigschmidt/CS891/tree/master/assignment1b)
+* Initial submission: Thursday, February 2nd, 2023 by 11:59pm
+* Revised submission: with assignment 1b final submission
