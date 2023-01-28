@@ -113,3 +113,7 @@
 21. **How Will We Know When New Programming Assignments Are Available?**
 
     When a new assignment is ready for release (e.g., the previous assignment is complete, the automated tests are installed, and a video walkthrough of the assignment specification, skeletons, and tests is available) it will be announced on piazza.  The due dates for all assignments are available [here](https://github.com/douglascraigschmidt/CS395/wiki/Assignment-Deadlines).
+
+22. **When Will the Quiz Results Be Available?**
+
+    We strive to grade quizzes taken on Wednesday graded by the Monday after they are given.  You should get comments on answers that you got wrong, so please feel free to ask me about any questions you have regarding the grading.
