@@ -10,4 +10,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1c](https://github.com/douglascraigschmidt/CS891/tree/master/assignment1c)
 * Initial submission: Wednesday, February 15th, 2023 by 11:59pm
-* Revised submission: with assignment 1c final submission
+* Revised submission: Monday, February 20th, 2023 by 11:59pm
