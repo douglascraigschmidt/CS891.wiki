@@ -117,3 +117,7 @@
 22. **When Will the Quiz Results Be Available?**
 
     We strive to grade quizzes taken on Wednesday graded by the Monday after they are given.  You should get comments on answers that you got wrong, so please feel free to ask me about any questions you have regarding the grading.
+
+23. **Will There Be a Final Exam and If So When/Where Will It Be Held?**
+
+    We may have a final exam, depending on when the final submission of the final assignment is due (if it's due during exam week then there will be no final exam.  Please see [here](https://www.dre.vanderbilt.edu/~schmidt/cs891/) for information on when and where the final exam will be held if there is one.
