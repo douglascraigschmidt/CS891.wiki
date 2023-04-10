@@ -123,3 +123,7 @@
 23. **Will There Be a Final Exam and If So When/Where Will It Be Held?**
 
     We may have a final exam, depending on when the final submission of the final assignment is due. If this final submission due during exam week then there will be no final exam (we'll know this before the final week of class).  Please see [here](https://www.dre.vanderbilt.edu/~schmidt/cs891/) for information on when and where the final exam will be held if there is one.
+
+24. **What are the Consequences of Not Attending Class?**
+
+    Class attendance is mandatory.  Attendance will be taken in class and students who miss classes without advanced permission will not have their initial program submissions reviewed.
