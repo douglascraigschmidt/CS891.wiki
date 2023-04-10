@@ -126,4 +126,4 @@
 
 24. **What are the Consequences of Not Attending Class?**
 
-    Class attendance is mandatory.  Attendance will be taken in class and students who miss classes without advanced permission will not have their initial program submissions reviewed.
+    Class attendance is mandatory.  Please see [here](https://www.dre.vanderbilt.edu/~schmidt/cs253/assignments.html) for an overview of the class attendance policies and how it affects final grades.  Moreover, attendance will be taken in class and students who miss classes without advanced permission will not have their initial program submissions reviewed.
