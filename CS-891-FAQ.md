@@ -21,9 +21,9 @@
     *   Are curious about how the Java and Spring software stacks are designed and implemented
     *   Are willing/able to carefully read/follow the instructions in the course assignments and announcements.
 
-3. **Can students take this course if they have little/no prior experience programming Java?**
+3. **Can students take this course if they have little/no prior experience programming with Java?**
 
-    No, this course assumes that students have experience programming with Java, which is why CS 1101 is a prerequisite rather than CS 1104. Additional material on object-oriented Java programming is available at the [Android App Development](https://www.coursera.org/specializations/android-app-development) Coursera specialization website and material on functional Java programming is available at my YouTube playlist [hrere](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
+    No, this course assumes that students have experience programming with Java, which is why CS 1101 is a required prerequisite rather than CS 1104. Additional material on object-oriented Java programming is available at the [Android App Development](https://www.coursera.org/specializations/android-app-development) Coursera specialization website and material on functional Java programming is available at my YouTube playlist [hrere](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
 
 4. **What happens if we don't submit our code for instructor review by the deadline?**
 
