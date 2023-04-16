@@ -22,7 +22,7 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 2c](https://github.com/douglascraigschmidt/CS891/tree/master/assignment2c)
 * Initial submission: Tuesday, April 11th, 2023 by 11:59pm
-* Revised submission: With the final submission of assignment 2
+* Revised submission: Wednesday, April 19th, 2023 by 11:59pm
 
 [Assignment 3](https://github.com/douglascraigschmidt/CS891/tree/master/assignment3)
 * Initial submission: Friday, April 21st, 2023 by 11:59pm
