@@ -8,3 +8,7 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: Friday, February 2nd, 2024 by 11:59pm
 * Revised submission: with assignment 1 final submission
 
+[Assignment 1c](https://github.com/douglascraigschmidt/CS891/tree/master/assignment1c)
+* Initial submission: Wednesday, February 14th, 2024 by 11:59pm
+* Revised submission: with assignment 1 final submission
+
