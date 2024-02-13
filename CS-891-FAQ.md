@@ -131,3 +131,7 @@
 25. **Do we need to keep revision comments from previous submissions?**
 
     No, that's not necessary, but please make sure to address my comments in your next submission(s)!
+
+26. **Can the Google Submission Form Be Completed More Than Once?**
+
+    Sure, that's fine.
