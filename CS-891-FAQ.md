@@ -128,10 +128,14 @@
 
     Class attendance is mandatory.  Please see [here](https://www.dre.vanderbilt.edu/~schmidt/cs253/assignments.html) for an overview of the class attendance policies and how it affects final grades.  Moreover, attendance may be taken in class and students who miss classes without advanced permission will not have their initial program submissions reviewed.
 
-25. **Do we need to keep revision comments from previous submissions?**
+25. **Do We Need to Keep Revision Comments From Previous Submissions?**
 
     No, that's not necessary, but please make sure to address my comments in your next submission(s)!
 
 26. **Can the Google Submission Form Be Completed More Than Once?**
 
     Sure, that's fine.
+
+27. **What is the Quiz Format and Policies?**
+
+    There will be a graded quiz during class every two weeks, typically on Wednesday, that are largely be based on material presented and/or discussed in class, so make sure to attend class to prepare for the quizzes. Quizzes are typically returned and reviewed in class the Monday after the quiz was given. There will be no ``makeup'' quizzes unless you ask permission from me before the quiz.
