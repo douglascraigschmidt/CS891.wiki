@@ -106,7 +106,7 @@
 
 19. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
-    It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
+    It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the unit tests are updated periodically, so tests that passed in earlier assignments may no longer pass when the tests are improved. Your goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
 
 20. **What is the Google Survey Form and Why is It Important?**
 
