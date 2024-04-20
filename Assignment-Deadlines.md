@@ -26,4 +26,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 3](https://github.com/douglascraigschmidt/CS891/tree/master/assignment3)
 * Initial submission: Friday, April 19th, 2024 by 11:59pm
-* Revised submission: with assignment 3 final submission
+* Revised submission: Friday, April 26th, 2024 by 11:59pm
